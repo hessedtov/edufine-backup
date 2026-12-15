@@ -14,21 +14,21 @@ kbd{background:#f1f3f4;border:1px solid #c9ced3;border-bottom-width:2px;border-r
 .how{padding-left:22px}.how li{margin:8px 0}
 .cpbtn{background:#1a73e8;color:#fff;border:0;border-radius:8px;padding:8px 16px;font-size:15px;font-weight:bold;cursor:pointer;font-family:inherit}.cpbtn:hover{background:#1558b8}
 .codeview{margin:10px 0 0}.codeview summary{cursor:pointer;color:#1a4fa0;font-size:14px}
-.mock{position:relative;width:560px;max-width:100%;height:236px;border:1px solid #c9ced3;border-radius:10px;overflow:hidden;background:#fff;margin:8px 0 12px;font-size:13px;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.mock{--tx:324px;--dx:215px;--dy:-95px;position:relative;width:560px;max-width:100%;height:236px;border:1px solid #c9ced3;border-radius:10px;overflow:hidden;background:#fff;margin:8px 0 12px;font-size:13px;box-shadow:0 2px 8px rgba(0,0,0,.08)}
 .m-top{height:28px;background:#dfe3e8;display:flex;align-items:center;gap:6px;padding:0 10px}.dot{width:10px;height:10px;border-radius:50%}.dot.r{background:#ff5f57}.dot.y{background:#febc2e}.dot.g{background:#28c840}
 .m-tab{margin-left:10px;background:#fff;border-radius:8px 8px 0 0;padding:3px 18px;font-size:12px;color:#444}
 .m-addr{height:32px;background:#fff;border-bottom:1px solid #e3e7ec;display:flex;align-items:center;padding:0 12px}.m-url{background:#f1f3f4;border-radius:14px;padding:3px 16px;color:#777;width:70%}
 .m-bar{height:30px;background:#f7f8fa;border-bottom:1px solid #e3e7ec;display:flex;align-items:center;gap:14px;padding:0 12px;position:relative}.m-bm{color:#555}
 .m-new{background:#e6f0ff;border:1px solid #9bbcf3;border-radius:6px;padding:1px 8px;color:#1a4fa0;font-weight:bold;opacity:0;animation:mAdd 7s infinite}
-.m-hint{position:absolute;right:12px;color:#d93025;font-weight:bold;animation:mHint 7s infinite}
+.m-hint{position:absolute;left:var(--tx);transform:translateX(-50%);color:#d93025;font-weight:bold;animation:mHint 7s infinite}
 .m-page{position:absolute;left:0;right:0;top:92px;bottom:0;background:#fff}
 .m-btn{position:absolute;left:36px;top:62px;background:#1a73e8;color:#fff;border-radius:8px;padding:8px 16px;font-weight:bold;font-size:15px}
 .m-ghost{position:absolute;left:36px;top:62px;background:#1a73e8;color:#fff;border-radius:8px;padding:6px 12px;font-weight:bold;font-size:13px;opacity:0;animation:mGhost 7s infinite;box-shadow:0 4px 10px rgba(0,0,0,.25)}
 .m-cur{position:absolute;left:96px;top:78px;animation:mCur 7s infinite;filter:drop-shadow(0 1px 1px rgba(0,0,0,.3))}
 .m-step{position:absolute;left:16px;bottom:12px;font-weight:bold;color:#1a4fa0;background:#fff8e1;border:1px solid #f0d58a;border-radius:6px;padding:2px 10px;opacity:0}
 .s1{animation:mS1 7s infinite}.s2{animation:mS2 7s infinite}.s3{animation:mS3 7s infinite;color:#0a7a3d;background:#e8f7ee;border-color:#9bd9b5}
-@keyframes mGhost{0%,18%{opacity:0;transform:translate(0,0)}22%{opacity:1;transform:translate(0,0)}60%{opacity:1;transform:translate(190px,-58px)}66%,100%{opacity:0;transform:translate(190px,-58px)}}
-@keyframes mCur{0%,18%{transform:translate(0,0)}60%,70%{transform:translate(190px,-58px)}85%,100%{transform:translate(0,0)}}
+@keyframes mGhost{0%,18%{opacity:0;transform:translate(0,0)}22%{opacity:1;transform:translate(0,0)}60%{opacity:1;transform:translate(var(--dx),var(--dy))}66%,100%{opacity:0;transform:translate(var(--dx),var(--dy))}}
+@keyframes mCur{0%,18%{transform:translate(0,0)}60%,70%{transform:translate(var(--dx),var(--dy))}85%,100%{transform:translate(0,0)}}
 @keyframes mAdd{0%,62%{opacity:0}68%,94%{opacity:1}100%{opacity:0}}
 @keyframes mHint{0%,16%{opacity:0}22%,60%{opacity:1}66%,100%{opacity:0}}
 @keyframes mS1{0%,4%{opacity:0}8%,22%{opacity:1}26%,100%{opacity:0}}
@@ -77,7 +77,7 @@ footer{margin:40px 0 10px;color:#8a939a;font-size:13px;border-top:1px solid #eee
 <div class="mock" aria-hidden="true">
   <div class="m-top"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="m-tab">탭</span></div>
   <div class="m-addr"><span class="m-url">이 안내 페이지</span></div>
-  <div class="m-bar"><span class="m-bm">북마크 1</span><span class="m-bm">북마크 2</span><span class="m-new">📥 자료집계 일괄백업</span><span class="m-hint">↑ 여기에 놓기</span></div>
+  <div class="m-bar"><span class="m-bm">북마크 1</span><span class="m-bm">북마크 2</span><span class="m-bm">북마크 3</span><span class="m-bm">북마크 4</span><span class="m-new">📥 자료집계 일괄백업</span><span class="m-hint">↑ 여기에 놓기</span></div>
   <div class="m-page"><span class="m-btn">📥 자료집계 일괄백업</span><span class="m-ghost">📥 자료집계 일괄백업</span>
     <svg class="m-cur" width="22" height="22" viewBox="0 0 24 24"><path d="M4 2 L4 19 L8.6 14.8 L11.6 21.5 L14.2 20.3 L11.2 13.8 L17.5 13.8 Z" fill="#fff" stroke="#222" stroke-width="1.6" stroke-linejoin="round"/></svg>
   </div>
